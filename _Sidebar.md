@@ -1,0 +1,1 @@
+[Privacy policy for 3D Live Scanner](https://github.com/lvonasek/lvonasek.github.io/wiki/Privacy-policy-for-3D-Live-Scanner)
